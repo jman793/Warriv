@@ -1,8 +1,3 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
 # C extensions
 *.so
 
@@ -135,6 +130,8 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.env.dev
+.env.prod
 
 # Spyder project settings
 .spyderproject
@@ -169,3 +166,7 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# temp image for local testing
+temp_quest_images
+tracked_players.json
